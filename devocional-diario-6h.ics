@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//App do Pregador//Devocional diario//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:app-do-pregador-devocional-diario@local
+DTSTAMP:20270101T120000Z
+DTSTART:20270102T060000
+DTEND:20270102T063000
+RRULE:FREQ=DAILY
+SUMMARY:Devocional de hoje — App do Pregador
+DESCRIPTION:Seu devocional de hoje está pronto no App do Pregador. Abra o 
+ app na tela Devocional. Aviso criado pelo App do Pregador. Para parar\, a
+ pague este evento repetido no calendário.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Devocional de hoje — App do Pregador
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
